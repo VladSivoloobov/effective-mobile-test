@@ -24,12 +24,7 @@ docker compose up --build
 
 ### Локально
 
-1. Убедись, что PostgreSQL запущен с параметрами из `local.env`:
-   - **Пользователь:** `vlad`
-   - **База:** `Subscriptions`
-   - **Пароль:** `2280`
-
-2. Запусти приложение:
+1. Запусти приложение:
 
 ```bash
 go mod download
